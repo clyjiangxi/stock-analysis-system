@@ -74,3 +74,4 @@ frontend/                                 # 前端项目（Vue 3 + Vite）
 欢迎提交 issue 和 PR 改进本项目。
 
 ## License
+MIT
