@@ -1,0 +1,106 @@
+@import './base.css';
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  --dark-bg: #1f1f1f;
+  --dark-border: #3a3a3a;
+  --dark-text: #e0e0e0;
+  --dark-header-bg: #2a2a2a;
+  --dark-card-bg: #2a2a2a;
+  --dark-table-bg: #1f1f1f;
+  --dark-table-header-bg: #303030;
+  --dark-table-row-striped-bg: #242424;
+  --dark-table-row-hover-bg: #3f3f3f;
+}
+
+body {
+  background-color: var(--el-bg-color-page, #f0f2f5);
+  transition: background-color 0.3s;
+}
+
+.dark body {
+  background-color: var(--dark-bg);
+  color: var(--dark-text);
+}
+
+.dark .el-header {
+  background-color: var(--dark-header-bg) !important;
+  border-bottom: 1px solid var(--dark-border) !important;
+}
+
+.dark .el-aside {
+  background-color: var(--dark-header-bg) !important;
+  border-right: 1px solid var(--dark-border) !important;
+}
+
+.dark .el-menu {
+  background-color: var(--dark-header-bg) !important;
+  border-right: none !important;
+}
+
+.dark .el-menu-item:hover,
+.dark .el-menu-item:focus {
+  background-color: var(--dark-table-row-hover-bg) !important;
+}
+
+.dark .el-menu-item,
+.dark .el-sub-menu__title {
+  color: var(--dark-text) !important;
+}
+
+.dark .el-breadcrumb__inner,
+.dark .el-breadcrumb__separator {
+  color: var(--dark-text) !important;
+}
+
+.dark .el-button {
+  background-color: transparent !important;
+  color: var(--dark-text) !important;
+}
+
+.dark .el-card {
+  background-color: var(--dark-card-bg) !important;
+  color: var(--dark-text) !important;
+  border: 1px solid var(--dark-border) !important;
+}
+
+.dark .el-table,
+.dark .el-table__header-wrapper,
+.dark .el-table__body-wrapper {
+    background-color: var(--dark-table-bg) !important;
+}
+
+.dark .el-table th,
+.dark .el-table tr {
+    background-color: transparent !important;
+}
+
+.dark .el-table thead,
+.dark .el-table th.el-table__cell {
+    color: var(--dark-text) !important;
+    background-color: var(--dark-table-header-bg) !important;
+}
+
+.dark .el-table td.el-table__cell,
+.dark .el-table__cell {
+    background-color: transparent !important;
+    color: var(--dark-text) !important;
+    border-bottom: 1px solid var(--dark-border) !important;
+}
+
+.dark .el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell {
+    background-color: var(--dark-table-row-striped-bg) !important;
+}
+
+.dark .el-table--enable-row-hover .el-table__body tr:hover>td.el-table__cell {
+    background-color: var(--dark-table-row-hover-bg) !important;
+}
+
+a {
+  text-decoration: none;
+}
